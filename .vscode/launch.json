@@ -1,0 +1,64 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Ascension}",
+            "name": "Debug Ascension",
+            "target": "Ascension",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug Ascension"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Ascension}",
+            "name": "Release Ascension",
+            "target": "Ascension",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release Ascension"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Ascension}",
+            "name": "Debug ascension-mcp",
+            "target": "ascension-mcp",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug ascension-mcp"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Ascension}",
+            "name": "Release ascension-mcp",
+            "target": "ascension-mcp",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release ascension-mcp"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Ascension}",
+            "name": "Debug AscensionWidget",
+            "target": "AscensionWidget",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug AscensionWidget"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Ascension}",
+            "name": "Release AscensionWidget",
+            "target": "AscensionWidget",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release AscensionWidget"
+        }
+    ]
+}

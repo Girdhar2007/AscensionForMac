@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Ascension</string>
+	<key>CFBundleExecutable</key>
+	<string>Ascension</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.mehulgirdhar.ascension</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>Ascension</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.3.0</string>
+	<key>CFBundleVersion</key>
+	<string>3</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.productivity</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>26.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Ascension reads the current browser tab's address to measure focus purity and to soft-block sites you choose. Only when you switch this on.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Ascension imports calendar events as planned blocks and can save finished sessions to a calendar you choose.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Ascension imports calendar events as planned blocks and can save finished sessions to a calendar you choose.</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>Personal tool.</string>
+</dict>
+</plist>
